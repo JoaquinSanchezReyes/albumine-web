@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 
 import { Hills } from '../components/Hills';
 import { joinWaitlist, waitlistOpen, type Phone } from '../lib/waitlist';
@@ -12,6 +12,9 @@ const PHONES: { value: Phone; label: string }[] = [
 
 export function Pilot() {
   const [status, setStatus] = useState<Status>('idle');
+  // El HTML llega antes que React. Hasta que React responda, enviar el formulario pondría el correo en la dirección.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -72,7 +75,7 @@ export function Pilot() {
                   ))}
                 </div>
               </fieldset>
-              <button type="submit" disabled={!waitlistOpen || status === 'sending'} className="boton mt-6 w-full text-lg">
+              <button type="submit" disabled={!waitlistOpen || !ready || status === 'sending'} className="boton mt-6 w-full text-lg">
                 {!waitlistOpen
                   ? 'Inscripciones muy pronto'
                   : status === 'sending'
