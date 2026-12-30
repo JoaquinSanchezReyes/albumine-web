@@ -1,8 +1,10 @@
+import { WAITLIST_OPEN } from '../site';
+
 const URL_BASE = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined;
 
-/** Sin conexión configurada, el sitio no ofrece un formulario que no guardaría nada. */
-export const waitlistOpen = Boolean(URL_BASE && KEY);
+/** Sin política publicada o sin conexión configurada, el sitio no ofrece un formulario que no debe o no puede guardar. */
+export const waitlistOpen = WAITLIST_OPEN && Boolean(URL_BASE && KEY);
 
 export type Phone = 'iphone' | 'android';
 

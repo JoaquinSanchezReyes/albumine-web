@@ -28,6 +28,6 @@ Con un dominio propio, cambia las direcciones `og:` de `index.html`.
 1. Ejecuta `supabase/lista-de-espera.sql` en el SQL Editor de Supabase.
 2. En GitHub: Settings > Secrets and variables > Actions > Variables, crea `VITE_SUPABASE_URL` y
    `VITE_SUPABASE_PUBLISHABLE_KEY` (la clave pública, nunca la secreta).
-3. Vuelve a publicar.
+3. Publica la política de privacidad y cambia `WAITLIST_OPEN` a `true` en `src/site.ts`.
 
-Mientras falten, el formulario aparece como "muy pronto".
+Mientras falte algo de esto, el formulario aparece como "muy pronto".
