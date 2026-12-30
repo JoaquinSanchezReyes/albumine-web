@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@font-face { font-family: Inter; src: url('./assets/fonts/inter-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url('./assets/fonts/inter-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: Inter; src: url('./assets/fonts/inter-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+/* Colores de la app (src/shared/theme y categories.ts) y del ícono. */
+@theme {
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-primary: #0b6e5b;
+  --color-cerro: #1f8f78;
+  --color-bosque: #0b4f42;
+  --color-crema: #fff4d6;
+  --color-ambar: #ffc27a;
+  --color-tinta: #13211d;
+  --color-suave: #55635f;
+  --color-superficie: #f2f5f4;
+  --color-borde: #7c8a86;
+  --color-error: #b3261e;
+  --color-patrimonio: #9a4b16;
+  --color-plaza: #6b3fa0;
+  --color-mirador: #1f5fa8;
+  --color-naturaleza: #2e7d32;
+  --shadow-lamina: 0 2px 8px rgb(0 0 0 / 0.22);
+  --animate-pegar: pegar 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+@keyframes pegar {
+  from { transform: scale(1.35) rotate(-8deg); opacity: 0; }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ambar font-sans text-tinta antialiased; overflow-x: clip; }
+  h1, h2 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@utility banda { @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8; }
+@utility titulo { @apply text-[2.125rem] leading-[1.08] font-bold tracking-[-0.025em] sm:text-5xl; }
+@utility boton { @apply inline-flex min-h-13 items-center justify-center rounded-xl bg-primary px-6 text-center font-semibold text-white transition-colors hover:bg-bosque disabled:bg-suave; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
