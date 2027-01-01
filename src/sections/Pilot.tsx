@@ -35,7 +35,7 @@ export function Pilot() {
         <div>
           <h2 className="titulo">Sé de los primeros en llenar el álbum</h2>
           <p className="mt-4 max-w-[32rem] text-lg leading-relaxed">
-            Buscamos a quienes quieran recorrer Concepción con AlbuMine antes que nadie. Deja tu correo y te
+            Buscamos a quienes quieran recorrer Concepción y sus alrededores con AlbuMine antes que nadie. Deja tu correo y te
             avisamos cuando parta el piloto.
           </p>
         </div>

@@ -1,5 +1,6 @@
 import { Hills } from '../components/Hills';
 import { Sticker } from '../components/Sticker';
+import { PLACES_CLAIM } from '../lib/catalog';
 import { PLACES } from '../lib/game';
 
 const [campanil, plaza, catedral] = PLACES;
@@ -20,7 +21,8 @@ export function Hero() {
             Colecciona el mundo, lámina por lámina
           </h1>
           <p className="mt-5 max-w-[32rem] text-lg leading-relaxed sm:text-xl">
-            Visita lugares reales, sácales una foto y pégalos en tu álbum. Partimos en Concepción, Chile.
+            Visita lugares reales, sácales una foto y pégalos en tu álbum. Partimos en Concepción, Chile,
+            con {PLACES_CLAIM}.
           </p>
           <a href="#piloto" className="boton mt-7 w-full text-lg sm:w-auto">
             Únete al piloto en Concepción

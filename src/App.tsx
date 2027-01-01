@@ -1,4 +1,6 @@
+import { Albums } from './sections/Albums';
 import { Footer } from './sections/Footer';
+import { Friends } from './sections/Friends';
 import { Header } from './sections/Header';
 import { Hero } from './sections/Hero';
 import { HowItWorks } from './sections/HowItWorks';
@@ -14,6 +16,8 @@ export function App() {
         <Hero />
         <HowItWorks />
         <Preview />
+        <Albums />
+        <Friends />
         <Vision />
         <Pilot />
       </main>

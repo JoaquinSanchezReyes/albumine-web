@@ -13,6 +13,7 @@ npm run build    # revisa tipos y genera dist/ con el contenido ya escrito en el
 - **Secciones:** `src/sections/`, una por archivo.
 - **Contacto y redes:** `src/site.ts`.
 - **Lugares, XP y niveles de la demo:** `src/lib/game.ts`. Son los mismos de la app.
+- **Catálogo de álbumes y categorías:** `src/lib/catalog.ts`. También viene de la app.
 - **Colores y letra:** `src/index.css`.
 - **Dibujos de las láminas:** `src/components/PlacePicture.tsx`.
 

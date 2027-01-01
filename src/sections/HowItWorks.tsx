@@ -56,12 +56,12 @@ function TitleScene() {
 const STEPS: { title: string; text: string; scene: ReactNode }[] = [
   {
     title: 'Visita un lugar real',
-    text: 'El GPS comprueba que estás a menos de 100 metros. Desde el sofá no vale.',
+    text: 'El GPS comprueba que estás ahí, normalmente a menos de 100 metros. Desde el sofá no vale.',
     scene: <RadiusScene />,
   },
   {
     title: 'Saca tu foto y gana XP',
-    text: `Tu foto se convierte en la lámina de ese lugar. Cada lugar nuevo suma ${PLACE_XP} XP.`,
+    text: `La cámara te guía hasta la lámina más cercana. Tu foto la completa, y cada lugar nuevo suma ${PLACE_XP} XP.`,
     scene: <PhotoScene />,
   },
   {

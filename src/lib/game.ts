@@ -1,6 +1,7 @@
 /**
  * Reglas y datos copiados de la app, para que la demo cuente lo mismo que el producto:
  * niveles en src/features/levels/levels.ts; lugares y XP en supabase/seed.sql.
+ * El resto de los álbumes está en catalog.ts.
  * Si cambian allá, hay que cambiarlos aquí.
  */
 export type Category = 'patrimonio' | 'plaza' | 'mirador' | 'naturaleza';
@@ -29,6 +30,8 @@ export const PLACES: Place[] = [
 
 export const PLACE_XP = 50;
 export const ALBUM_XP = 200;
+/** Por completar un reto en grupo (migración challenges de la app). */
+export const CHALLENGE_XP = 100;
 
 export const LEVELS = [
   { name: 'Turista', minXp: 0 },

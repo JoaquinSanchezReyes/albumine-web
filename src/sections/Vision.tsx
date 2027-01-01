@@ -1,3 +1,5 @@
+import { ALBUM_COUNT, PLACES_CLAIM } from '../lib/catalog';
+
 /** De afuera hacia adentro: cada territorio contiene al siguiente, igual que en la app. */
 const RINGS = [
   { name: 'El mundo', r: 390, fill: '#0B6E5B', ink: '#fff', y: 78 },
@@ -7,8 +9,8 @@ const RINGS = [
 ];
 
 const STAGES = [
-  { name: 'Concepción', text: 'El piloto: cinco lugares y el primer álbum.' },
-  { name: 'Biobío', text: 'Después, las ciudades vecinas y sus propios álbumes.' },
+  { name: 'Concepción', text: `El piloto: ${PLACES_CLAIM} y ${ALBUM_COUNT} álbumes, con nueve comunas vecinas incluidas.` },
+  { name: 'Biobío', text: 'Después, el resto de la región, con sus propios álbumes.' },
   { name: 'Chile', text: 'Un país entero por coleccionar, ciudad a ciudad.' },
   { name: 'El mundo', text: 'Donde viajes, habrá un álbum esperándote.' },
 ];

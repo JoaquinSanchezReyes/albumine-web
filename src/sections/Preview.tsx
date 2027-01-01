@@ -18,7 +18,7 @@ export function Preview() {
       <div className="banda">
         <h2 className="titulo max-w-[20ch]">Tu ciudad, convertida en álbum</h2>
         <p className="mt-4 max-w-[36rem] text-lg leading-relaxed">
-          Este es el primero. Te faltan dos láminas: tócalas y mira qué pasa.
+          Este es el primer álbum. Te faltan dos láminas: tócalas y mira qué pasa.
         </p>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:gap-8">
